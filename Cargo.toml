@@ -1,0 +1,34 @@
+[package]
+name = "kilna-plugin-suno"
+version = "0.1.0"
+description = "Makes a kilna song's takes in Suno: its style and lyrics sent over the official Suno MCP, the takes handed back to choose from, the kept one downloaded."
+authors = ["Kirill Lakhtachev <lahtachev@gmail.com>"]
+license = "MIT"
+repository = "https://github.com/lacodda/kilna-plugin-suno"
+edition = "2024"
+rust-version = "1.89"
+
+[dependencies]
+base64 = "0.23"
+getrandom = "0.3"
+jiff = "0.2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.11"
+ureq = { version = "3.5", features = ["json"] }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Foundation"] }
+
+[dev-dependencies]
+tempfile = "3"
+
+[lints.rust]
+unsafe_code = "deny"
+
+[lints.clippy]
+all = { level = "deny", priority = -1 }
+
+[profile.release]
+strip = true
+lto = "thin"
