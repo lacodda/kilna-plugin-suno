@@ -1,6 +1,6 @@
 [package]
 name = "kilna-plugin-suno"
-version = "0.1.0"
+version = "0.2.0"
 description = "Makes a kilna song's takes in Suno: its style and lyrics sent over the official Suno MCP, the takes handed back to choose from, the kept one downloaded."
 authors = ["Kirill Lakhtachev <lahtachev@gmail.com>"]
 license = "MIT"
