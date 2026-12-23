@@ -29,6 +29,7 @@ pub fn manifest() -> Value {
         "protocol_version": PROTOCOL_VERSION,
         "name": "Suno",
         "version": env!("CARGO_PKG_VERSION"),
+        "repository": env!("CARGO_PKG_REPOSITORY"),
         "description": "Makes a song's takes in Suno from its style and lyrics, and downloads the one you keep.",
         "descriptions": {
             "ru": "Делает дубли песни в Suno по её стилю и тексту и скачивает тот, который вы оставили."
